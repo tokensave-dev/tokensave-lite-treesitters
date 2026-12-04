@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.85%2B-orange.svg)](https://www.rust-lang.org)
 
-Essential tree-sitter grammars for [tokensave](https://github.com/aovestdipaperino/tokensave). This is the **lite** tier, bundling the 7 most common languages.
+Essential tree-sitter grammars for [tokensave](https://github.com/tokensave-dev/tokensave-cli). This is the **lite** tier, bundling the 7 most common languages.
 
 ## Languages
 
