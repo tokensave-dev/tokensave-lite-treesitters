@@ -5,7 +5,7 @@ authors = ["Enzo Lombardi <enzinol@gmail.com>"]
 edition = "2024"
 description = "Essential tree-sitter grammars for tokensave (7 languages), pure Rust: no C grammar sources"
 license = "MIT"
-repository = "https://github.com/aovestdipaperino/tokensave-lite-treesitters"
+repository = "https://github.com/tokensave-dev/tokensave-lite-treesitters"
 readme = "README.md"
 
 [workspace]
